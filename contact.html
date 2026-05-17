@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Book a Call — Tabula Accounting</title>
+  <meta name="description" content="Book a 30-minute discovery call or send us a message. Every conversation starts with understanding your production and your business goals.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">TABULA<span>.</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="nav-cta active">Book a Call</a>
+      </div>
+      <div class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <div class="mobile-menu">
+    <button class="mobile-close" aria-label="Close">&times;</button>
+    <a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Book a Call</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero hero-mini">
+    <div class="hero-bg"></div>
+    <div class="hero-grain"></div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="label hero-label">Get In Touch</span>
+        <h1>Every conversation starts with understanding your business.</h1>
+        <p class="hero-subtitle">Book a 30-minute discovery call or send us a message. No pitch. No pressure. Just a conversation about your production and what you need.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact + Calendly -->
+  <section class="section section-dark-2">
+    <div class="container">
+      <div class="grid-2" style="gap: 4rem; align-items: start;">
+
+        <!-- Contact Form -->
+        <div class="reveal" id="contact-form">
+          <div class="section-header">
+            <span class="label" style="color: var(--primary-light); margin-bottom: 1rem; display: block;">Send a Message</span>
+            <h2 style="font-size: 1.75rem; margin-bottom: 0.75rem;">Prefer to write?</h2>
+            <p style="color: var(--text-muted); font-size: 1rem;">Fill out the form below and we'll respond within one business day.</p>
+          </div>
+
+          <form class="contact-form" id="tabula-contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="first-name">First Name *</label>
+                <input type="text" id="first-name" name="firstname" required placeholder="Your first name">
+              </div>
+              <div class="form-group">
+                <label for="last-name">Last Name *</label>
+                <input type="text" id="last-name" name="lastname" required placeholder="Your last name">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required placeholder="you@company.com">
+            </div>
+            <div class="form-group">
+              <label for="company">Company Name</label>
+              <input type="text" id="company" name="company" placeholder="Your production company">
+            </div>
+            <div class="form-group">
+              <label for="business-type">Type of Business</label>
+              <select id="business-type" name="business_type">
+                <option value="" disabled selected>Select your business type</option>
+                <option value="Commercial Production Company">Commercial Production Company</option>
+                <option value="Post-Production Facility">Post-Production Facility</option>
+                <option value="Equipment Rental House">Equipment Rental House</option>
+                <option value="Production Service Company">Production Service Company</option>
+                <option value="Independent Film Production">Independent Film Production</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">How can we help? *</label>
+              <textarea id="message" name="message" required placeholder="Tell us about your production accounting needs, your current volume, and what's not working."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;" id="form-submit-btn">Send Message</button>
+            <p class="text-sm" style="color:var(--text-muted);text-align:center;margin-top:0.5rem;">We'll respond within one business day. No spam.</p>
+            <div id="form-success" style="display:none;padding:1.5rem;background:rgba(64,118,219,0.1);border:1px solid var(--primary);border-radius:var(--radius-md);text-align:center;margin-top:1rem;">
+              <strong style="color:var(--text-white);">Message sent.</strong>
+              <p style="color:var(--text-muted);font-size:0.9375rem;margin-top:0.5rem;">We'll be in touch within one business day.</p>
+            </div>
+            <div id="form-error" style="display:none;padding:1rem;background:rgba(248,113,113,0.1);border:1px solid #f87171;border-radius:var(--radius-md);text-align:center;margin-top:1rem;">
+              <p style="color:#f87171;font-size:0.9375rem;">Something went wrong. Please email us directly at <a href="mailto:info@tabulaaccounting.com" style="color:#f87171;text-decoration:underline;">info@tabulaaccounting.com</a>.</p>
+            </div>
+          </form>
+        </div>
+
+        <!-- Calendly Embed -->
+        <div class="reveal reveal-delay-2" id="book-call">
+          <div class="section-header">
+            <span class="label" style="color: var(--accent); margin-bottom: 1rem; display: block;">Book a Call</span>
+            <h2 style="font-size: 1.75rem; margin-bottom: 0.75rem;">Prefer to talk?</h2>
+            <p style="color: var(--text-muted); font-size: 1rem;">Schedule a 30-minute discovery call at a time that works for you.</p>
+          </div>
+
+          <div class="calendly-container">
+            <div class="calendly-inline-widget" id="calendly-widget" style="min-width:320px;height:700px;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Info -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="grid-3 reveal">
+        <div class="card" style="text-align: center;">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--primary-light)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin: 0 auto 1rem;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <h4>Email</h4>
+          <a href="mailto:info@tabulaaccounting.com" style="color: var(--primary-light); font-size: 1rem; margin-top: 0.5rem; display: block;">info@tabulaaccounting.com</a>
+        </div>
+        <div class="card" style="text-align: center;">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--primary-light)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin: 0 auto 1rem;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <h4>Location</h4>
+          <p style="color: var(--text-muted); font-size: 1rem; margin-top: 0.5rem;">Atlanta, Georgia<br>Serving production nationwide</p>
+        </div>
+        <div class="card" style="text-align: center;">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--primary-light)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin: 0 auto 1rem;"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <h4>Hours</h4>
+          <p style="color: var(--text-muted); font-size: 1rem; margin-top: 0.5rem;">Monday – Friday<br>9:00 AM – 6:00 PM ET</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What to Expect -->
+  <section class="section section-dark-2">
+    <div class="container">
+      <div class="section-header centered reveal">
+        <span class="label">What to Expect</span>
+        <h2>What happens on a discovery call.</h2>
+      </div>
+      <div class="grid-3 reveal">
+        <div class="card" style="text-align: center;">
+          <div style="font-size: 2.5rem; font-weight: 800; color: var(--primary-light); margin-bottom: 1rem;">01</div>
+          <h4>We learn about your business</h4>
+          <p style="font-size: 0.9375rem; color: var(--text-muted); margin-top: 0.5rem;">Your company, your production volume, how your finances are currently handled, and what's not working.</p>
+        </div>
+        <div class="card" style="text-align: center;">
+          <div style="font-size: 2.5rem; font-weight: 800; color: var(--primary-light); margin-bottom: 1rem;">02</div>
+          <h4>We explain how Tabula works</h4>
+          <p style="font-size: 0.9375rem; color: var(--text-muted); margin-top: 0.5rem;">Which service tier fits, what deliverables look like, how billing works, and what to expect during onboarding.</p>
+        </div>
+        <div class="card" style="text-align: center;">
+          <div style="font-size: 2.5rem; font-weight: 800; color: var(--primary-light); margin-bottom: 1rem;">03</div>
+          <h4>You decide</h4>
+          <p style="font-size: 0.9375rem; color: var(--text-muted); margin-top: 0.5rem;">No pressure. If we're the right fit, we send an engagement letter and get started. If not, no hard feelings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="font-size:1.75rem;">TABULA<span>.</span></a>
+          <p>Production finance for commercial video and film companies. We move at the speed of production.</p>
+          <p style="margin-top:0.75rem; font-size: 0.8125rem;">Atlanta, GA · Los Angeles, CA</p>
+        </div>
+        <div class="footer-col"><h4>Services</h4><a href="services.html#bookkeeping">Bookkeeping</a><a href="services.html#cost-reports">Cost Reports & Budgets</a><a href="services.html#full-service">Full-Service Accounting</a><a href="services.html#retainer">Monthly Retainers</a></div>
+        <div class="footer-col"><h4>Company</h4><a href="about.html">About Tabula</a><a href="services.html">Services & Pricing</a><a href="contact.html">Contact</a><a href="contact.html">Book a Call</a></div>
+        <div class="footer-col"><h4>Contact</h4><a href="mailto:info@tabulaaccounting.com">info@tabulaaccounting.com</a><a href="contact.html">Discovery Call</a><p style="padding: 0.375rem 0; font-size: 0.9375rem;">Mon – Fri, 9am – 6pm ET</p></div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Tabula Accounting. All rights reserved.</p>
+        <div class="footer-legal"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      var el = document.getElementById('calendly-widget');
+      var obs = new IntersectionObserver(function (entries) {
+        if (!entries[0].isIntersecting) return;
+        obs.disconnect();
+        el.setAttribute('data-url', 'https://calendly.com/tabula-acct/30min?background_color=1c2333&text_color=ffffff&primary_color=4076db&hide_gdpr_banner=1');
+        var s = document.createElement('script');
+        s.src = 'https://assets.calendly.com/assets/external/widget.js';
+        document.body.appendChild(s);
+      }, { rootMargin: '400px' });
+      obs.observe(el);
+    })();
+  </script>
+  <script>
+    document.getElementById('tabula-contact-form').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const form = e.target;
+      const btn = document.getElementById('form-submit-btn');
+      const successEl = document.getElementById('form-success');
+      const errorEl = document.getElementById('form-error');
+
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+
+      btn.disabled = true;
+      btn.textContent = 'Sending…';
+      errorEl.style.display = 'none';
+
+      const fields = ['firstname','lastname','email','company','business_type','message']
+        .map(name => ({ name, value: (form.elements[name] || {value:''}).value }))
+        .filter(f => f.value);
+
+      try {
+        const res = await fetch(
+          'https://api.hsforms.com/submissions/v3/integration/submit/246056714/c9018579-86b8-41fd-a5dc-06a2d6ec91be',
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              fields,
+              context: { pageUri: window.location.href, pageName: 'Contact' }
+            })
+          }
+        );
+        if (res.ok) {
+          form.reset();
+          btn.style.display = 'none';
+          successEl.style.display = 'block';
+        } else {
+          throw new Error('Non-OK response');
+        }
+      } catch {
+        btn.disabled = false;
+        btn.textContent = 'Send Message';
+        errorEl.style.display = 'block';
+      }
+    });
+  </script>
+</body>
+</html>
